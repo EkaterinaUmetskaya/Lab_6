@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8e8e8;
+    padding: 20px;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #a0826d;
+    font-size: 48px;
+    margin-bottom: 20px;
+    letter-spacing: 5px;
+}
+
+.search-box {
+    margin-bottom: 20px;
+}
+
+#newsSearch {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #a0826d;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.news-list {
+    margin-bottom: 20px;
+}
+
+.news-item {
+    background-color: white;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.news-header {
+    background-color: #a0826d;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+}
+
+.news-body {
+    padding: 15px;
+}
+
+.news-text {
+    color: #999;
+    font-style: italic;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.more-info {
+    color: #a0826d;
+    text-decoration: underline;
+    cursor: pointer;
+    font-style: italic;
+}
+
+.more-info:hover {
+    color: #8a6e5b;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.pagination button {
+    padding: 10px 20px;
+    background-color: #d3d3d3;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #666;
+}
+
+.pagination button:hover {
+    background-color: #bbb;
+}
+
+.pagination button.active {
+    background-color: #a0826d;
+    color: white;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+    background-color: white;
+    margin: 10% auto;
+    padding: 30px;
+    border-radius: 8px;
+    max-width: 600px;
+    position: relative;
+}
+
+.close {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #999;
+}
+
+.close:hover {
+    color: #333;
+}
+
+#modalTitle {
+    color: #a0826d;
+    margin-bottom: 15px;
+}
+
+#modalContent {
+    line-height: 1.6;
+    color: #666;
+}

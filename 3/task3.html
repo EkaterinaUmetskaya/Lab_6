@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Расписание</title>
+    <link rel="stylesheet" href="task3.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <div class="icon">📅</div>
+                <span>Расписание</span>
+            </div>
+            <div class="date-info" id="dateInfo" title="">
+                <div id="currentDate">02.03.2016</div>
+                <div class="week-label">нижняя неделя</div>
+            </div>
+        </div>
+        
+        <div class="filters">
+            <input type="text" id="searchSubject" placeholder="Поиск предмета">
+            <button class="search-btn">🔍</button>
+            <select id="filterCourse">
+                <option value="1">1 курс</option>
+                <option value="2">2 курс</option>
+                <option value="3">3 курс</option>
+                <option value="4">4 курс</option>
+            </select>
+            <select id="filterGroup">
+                <option value="ИВТ-1">ИВТ-1</option>
+                <option value="ИВТ-2">ИВТ-2</option>
+                <option value="ИВТ-3">ИВТ-3</option>
+            </select>
+            <select id="filterDay">
+                <option value="Понедельник">Понедельник</option>
+                <option value="Вторник">Вторник</option>
+                <option value="Среда">Среда</option>
+                <option value="Четверг">Четверг</option>
+                <option value="Пятница">Пятница</option>
+                <option value="Суббота">Суббота</option>
+            </select>
+        </div>
+        
+        <div id="scheduleList" class="schedule-list"></div>
+    </div>
+
+    <script src="task3.js"></script>
+</body>
+</html>

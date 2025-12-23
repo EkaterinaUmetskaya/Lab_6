@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEWS</title>
+    <link rel="stylesheet" href="task2.css">
+</head>
+<body>
+    <div class="container">
+        <h1>NEWS</h1>
+        
+        <div class="search-box">
+            <input type="text" id="newsSearch" placeholder="Search news...">
+        </div>
+        
+        <div id="newsList" class="news-list"></div>
+        
+        <div id="pagination" class="pagination"></div>
+    </div>
+    
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalContent"></p>
+        </div>
+    </div>
+
+    <script src="task2.js"></script>
+</body>
+</html>
